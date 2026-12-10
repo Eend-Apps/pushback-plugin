@@ -3,8 +3,21 @@
   "displayName": "Pushback",
   "version": "1.0.0",
   "description": "Your flights, live, in Claude: read the flights on your Pushback Board, add flights you already have, see gates, delays, seat maps, menus and lounges. Never books, changes or cancels a ticket.",
-  "author": { "name": "eend", "email": "hello@eend.app", "url": "https://thepushback.app" },
+  "author": {
+    "name": "eend",
+    "email": "hello@eend.app",
+    "url": "https://thepushback.app"
+  },
   "homepage": "https://thepushback.app",
   "license": "MIT",
-  "keywords": ["flights", "travel", "flight tracker", "airports", "lounges", "seat map"]
+  "keywords": [
+    "flights",
+    "travel",
+    "flight tracker",
+    "airports",
+    "lounges",
+    "seat map"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://thepushback.app/privacy"
 }
