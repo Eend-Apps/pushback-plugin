@@ -2,6 +2,8 @@
 
 # Pushback
 
+[![mcptry](https://mcptry.com/badge/app.thepushback/pushback)](https://mcptry.com/servers/app.thepushback/pushback)
+
 Your flights, live, in Claude. Pushback is a flight tracker for people who fly a lot. This plugin connects Claude to your Pushback Board so you can ask about your flights in your own words and add the ones you already have.
 
 ## What you can ask
