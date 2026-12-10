@@ -1,6 +1,6 @@
 {
-  "name": "pushback",
-  "displayName": "Pushback",
+  "name": "pushback-flights",
+  "displayName": "Pushback Flights",
   "version": "1.0.0",
   "description": "Your flights, live, in Claude: read the flights on your Pushback Board, add flights you already have, see gates, delays, seat maps, menus and lounges. Never books, changes or cancels a ticket.",
   "author": {
