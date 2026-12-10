@@ -1,4 +1,4 @@
-<p align="center"><img src=".claude-plugin/icon.png" width="128" height="128" alt="Pushback logo: PB on two yellow flap tiles"></p>
+<p align="center"><img src="assets/icon.png" width="128" height="128" alt="Pushback logo: PB on two yellow flap tiles"></p>
 
 # Pushback
 
