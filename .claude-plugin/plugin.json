@@ -1,10 +1,10 @@
 {
-  "name": "pushback-flights",
-  "displayName": "Pushback Flights",
+  "name": "pushback",
+  "displayName": "Pushback",
   "version": "1.0.0",
   "description": "Your flights, live, in Claude: read the flights on your Pushback Board, add flights you already have, see gates, delays, seat maps, menus and lounges. Never books, changes or cancels a ticket.",
   "author": {
-    "name": "eend",
+    "name": "eend PTY Ltd",
     "email": "hello@eend.app",
     "url": "https://thepushback.app"
   },
